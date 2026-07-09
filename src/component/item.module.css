@@ -1,7 +1,11 @@
 .Kg-item {
-  background-color: rgb(150, 63, 63) ;
-  color: white;
+  /* background-color: rgb(150, 63, 63) ; */
+  color: black;
+  border: 2px solid black;
 }
 .kg-span{
   font-weight: 890px;
+}
+.button{
+  float: right;
 }
